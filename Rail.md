@@ -6,7 +6,7 @@
 |--------|--------|
 stepper motor | 
 driver | 
-Raspbian Pi3 | Raspbian Buster
+Raspbian Pi 3 | Raspbian Buster
 profile | 120 cm
 language | python 2.7
 
