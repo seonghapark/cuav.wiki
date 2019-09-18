@@ -4,10 +4,10 @@
 
 | type | version |
 |--------|--------|
-stepper motor | 
-driver | 
+stepper motor | Nema 17(Torque: 1.68Nm)
+driver | TB6600
 Raspbian Pi B2 | Raspbian Buster
-profile | 120 cm
+rail length | 120 cm
 language | python 2.7
 
 ## Install Raspbian Buster in Raspbian Pi 3
