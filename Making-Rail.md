@@ -4,14 +4,57 @@
 
 | type | version |
 |--------|--------|
-stepper motor | Nema 17(Torque: 1.68Nm)
-driver | TB6600
+Stepper Motor | Nema 17(Torque: 1.68Nm)
+Driver | TB6600
 Raspbian Pi B2 | Raspbian Buster
-rail length | 120 cm
-language | python 2.7
+Rail Length | 120 cm
+Language | python 2.7
+
+### Stepper Motor
+
+<img src="https://images-na.ssl-images-amazon.com/images/I/71ira4eBkAL._SL1500_.jpg" width="30%">
+
+| type | info |
+|--------|--------|
+Model | 17HS4401G-PG518(Nema17)
+Ratio | 1:5.18
+Recommended Voltage | 12-24V
+Rated current | 1.6A
+Step Angle(W/O Gearbox) | 1.8°
+Holding Torque | 42Ncm
+
+
+### Driver
+<img src="https://images-na.ssl-images-amazon.com/images/I/61J7OdXyuTL._SL1000_.jpg" width="30%">
+
+| type | info |
+|--------|--------|
+Model | TB6600
+Recommended Voltage | 9V-42V
+Output current | 0.5A-4.0A
+Subdivision | 1/1, 1/2, 1/4, 1/8, 1/16, 1/32
+
+
+### Raspberry pi
+<img src="https://media.digikey.com/Photos/Raspberry%20Pi/RASPBERRY-PI-2-MODEL-B.JPG" width="30%">
+
+| type | info |
+|--------|--------|
+Model | Raspberry Pi 2 Model B
+OS | Raspbian Buster
+CPU | 900MHz quad-core ARM Cortex-A7 CPU
+RAM | 1GB
+Recommended Voltage | 3.3V
+Recommended Current | 2A
+
+<br/>
 
 ## Install Raspbian Buster in Raspbian Pi 3
 
 1. [Download](https://www.raspberrypi.org/downloads/raspbian/) img file (Raspbian Buster with desktop and recommended software)
 2. Using [balenaEtcher](https://www.balena.io/etcher/), load img file to SD card
 3. Set environment
+
+<br/>
+
+## How to connect Stepper motor, Driver, and Raspberry Pi
