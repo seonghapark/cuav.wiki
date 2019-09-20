@@ -58,3 +58,15 @@ Recommended Current | 2A
 <br/>
 
 ## How to connect Stepper motor, Driver, and Raspberry Pi
+
+1. Connect Motor and Motor Driver
+
+Color | Type
+|------|------|
+Red | B-
+Blue | B+
+Green | A-
+Black | A+
+
+
+2. Connect Motor Driver and Raspberry Pi
