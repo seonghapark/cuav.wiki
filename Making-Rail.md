@@ -59,14 +59,29 @@ Recommended Current | 2A
 
 ## How to connect Stepper motor, Driver, and Raspberry Pi
 
-1. Connect Motor and Motor Driver
+### Connect Motor and Motor Driver
+
+<img src="https://i.ibb.co/RzcdqG2/motormotor.jpg" width="30%">
+
+For this motor,
 
 Color | Type
 |------|------|
-Red | B-
-Blue | B+
-Green | A-
-Black | A+
+Red | `B-`
+Blue | `B+`
+Green | `A-`
+Black | `A+`
 
 
-2. Connect Motor Driver and Raspberry Pi
+### Connect Motor Driver and Raspberry Pi
+
+<img src="https://i.ibb.co/jVKzVMQ/Kakao-Talk-20190920-131017998.jpg" width="30%">
+
+### Connect adaptor to motor drive
+
+In my case, I use external power. So I connect (+) to `VCC`, and (-) to `GND`. It is DC, so **BE CAREFUL** to distinguish (+) and (-).
+
+### Connect adaptor to Raspberry Pi
+
+Raspberry Pi will burn if voltage is 12V, So use a different power than the motor driver. In my case, I use adapter for Raspberry Pi.(exclusive)
+
