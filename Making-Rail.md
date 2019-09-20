@@ -31,6 +31,8 @@ Holding Torque | 42Ncm
 |--------|--------|
 Model | TB6600
 Recommended Voltage | 9V-42V
+Input current | 0~5.0A
+Power | 160W
 Output current | 0.5A-4.0A
 Subdivision | 1/1, 1/2, 1/4, 1/8, 1/16, 1/32
 
@@ -81,7 +83,19 @@ Black | `A+`
 
 In my case, I use external power. So I connect (+) to `VCC`, and (-) to `GND`. It is DC, so **BE CAREFUL** to distinguish (+) and (-).
 
+
+Step Angle = Motor Step Angle / Micro Step
+
+
 ### Connect adaptor to Raspberry Pi
 
 Raspberry Pi will burn if voltage is 12V, So use a different power than the motor driver. In my case, I use adapter for Raspberry Pi.(exclusive)
 
+- `PLS+` = `CLK+`
+- `PLS-` = `CLK-`
+- `DIR+` = `CW+`
+- `DIR-` = `CW-`
+- `ENA+` = `EN+`
+- `ENA-` = `EN-`
+
+<img src="https://i.ibb.co/y4LbFmf/img.png" width="100%">
