@@ -6,7 +6,7 @@
 |--------|--------|
 Stepper Motor | Nema 17(Torque: 1.68Nm)
 Driver | TB6600
-Raspbian Pi B2 | Raspbian Buster
+Raspberry Pi B2 | Raspbian Buster
 Rail Length | 120 cm
 Language | python 2.7
 
