@@ -28,6 +28,9 @@ sudo docker pull ros:kinetic-robot
 sudo docker run -it ros:kinetic-robot // it: Enable keyboard input
 ```
 
+<br/>
+
+
 ## After starting docker
 
 ### Install pip3
