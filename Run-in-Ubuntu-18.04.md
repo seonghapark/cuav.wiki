@@ -44,3 +44,24 @@ pip3 install numpy
 pip3 install pyserial
 pip3 install rospy
 ```
+
+### Clone out project
+```
+https://github.com/seonghapark/cuav.git
+cd cuav/GUAVA
+catkin_make
+```
+
+### Some bash option
+```
+alias eb='nano ~/.bashrc'
+alias sb='source ~/.bashrc'
+alias cw='cd /cuav/GUAVA/catkin_ws'
+alias cs='cd /cuav/GUAVA/catkin_ws/catkin_ws/src'
+alias cm='cd /cuav/GUAVA/catkin_ws && catkin_make'
+source /opt/ros/kinetic/setup.bash
+source /cuav/GUAVA/catkin_ws/devel/setup.bash
+export ROS_PACKAGE_PATH=/cuav/GUAVA/catkin_ws/src/:/opt/ros/kinetic/share
+export ROS_MASTER_URI=http://localhost:11311
+export ROS_HOSTNAME=localhost
+```
