@@ -10,7 +10,7 @@
 
 ## Hardware Information
 
-| type | version |
+| Type | Version |
 |--------|--------|
 Stepper Motor | Nema 17(Torque: 1.68Nm)
 Driver | TB6600
@@ -22,7 +22,7 @@ Language | python 2.7
 
 <img src="https://images-na.ssl-images-amazon.com/images/I/71ira4eBkAL._SL1500_.jpg" width="30%">
 
-| type | info |
+| Type | Info |
 |--------|--------|
 Model | 17HS4401G-PG518(Nema17)
 Ratio | 1:5.18
@@ -35,7 +35,7 @@ Holding Torque | 42Ncm
 ### Driver
 <img src="https://images-na.ssl-images-amazon.com/images/I/61J7OdXyuTL._SL1000_.jpg" width="30%">
 
-| type | info |
+| Type | Info |
 |--------|--------|
 Model | TB6600
 Recommended Voltage | 9V-42V
@@ -48,7 +48,7 @@ Subdivision | 1/1, 1/2, 1/4, 1/8, 1/16, 1/32
 ### Raspberry pi
 <img src="https://media.digikey.com/Photos/Raspberry%20Pi/RASPBERRY-PI-2-MODEL-B.JPG" width="30%">
 
-| type | info |
+| Type | Info |
 |--------|--------|
 Model | Raspberry Pi 2 Model B
 OS | Raspbian Buster
