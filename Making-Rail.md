@@ -124,3 +124,11 @@ Raspberry Pi will burn if voltage is 12V, So use a different power than the moto
 - 1 cycle = 200 X 4 X 518 = **4144**
 
 ### Linear
+| Type | value |
+|------|-------|
+| Stepper Motor | · deg/step = 1.8º <br/> · steps/rev = 360/1.8 = 200 |
+| Micro Stepping | · pulse/step = 4 <br/> · pulse/rev = 800 |
+| Gear Reduction | · Multiplier = 5.18 |
+| Lead Screw | · Lead = 5|
+
+- Steps per inch = 200 X 4 X 5.18 / 5 = **828.8**
