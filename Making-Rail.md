@@ -1,4 +1,12 @@
 # Wiki for Making Rail
+## Contents
+- [Hardware Information](https://github.com/seonghapark/cuav/wiki/Making-Rail#hardware-information)
+- [Install Raspbian Buster in Raspbian Pi 3](https://github.com/seonghapark/cuav/wiki/Making-Rail#install-raspbian-buster-in-raspbian-pi-3)
+- [How to connect Stepper motor, Driver, and Raspberry Pi](https://github.com/seonghapark/cuav/wiki/Making-Rail#how-to-connect-stepper-motor-driver-and-raspberry-pi)
+- [Calculate step size](https://github.com/seonghapark/cuav/wiki/Making-Rail#calculate-step-size)
+
+<br/>
+
 
 ## Hardware Information
 
@@ -99,3 +107,20 @@ Raspberry Pi will burn if voltage is 12V, So use a different power than the moto
 - `ENA-` = `EN-`
 
 <img src="https://i.ibb.co/y4LbFmf/img.png" width="100%">
+
+<br/>
+
+## Calculate step size
+
+### Rotary
+
+| Type | value |
+|------|-------|
+| Stepper Motor | · deg/step = 1.8º <br/> · steps/rev = 360/1.8 = 200 |
+| Micro Stepping | · pulse/step = 4 <br/> · pulse/rev = 800 |
+| Rotary Table | · gear reduction = 1:5.18 <br/> · deg/rev = 360/5.18=69.49807 |
+
+- Steps per deg = 200 X 4 / 69.49807 = **11.51111**
+- 1 cycle = 200 X 4 X 518 = **4144**
+
+### Linear
