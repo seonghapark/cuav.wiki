@@ -1,7 +1,7 @@
 # Wiki for Making Rail
 ## Contents
 - [Hardware Information](https://github.com/seonghapark/cuav/wiki/Making-Rail#hardware-information)
-- [Install Raspbian Buster in Raspbian Pi 3](https://github.com/seonghapark/cuav/wiki/Making-Rail#install-raspbian-buster-in-raspbian-pi-3)
+- [Install Raspbian Jessie in Raspbian Pi 3](https://github.com/seonghapark/cuav/wiki/Making-Rail#install-raspbian-Jessie-in-raspbian-pi-3)
 - [How to connect Stepper motor, Driver, and Raspberry Pi](https://github.com/seonghapark/cuav/wiki/Making-Rail#how-to-connect-stepper-motor-driver-and-raspberry-pi)
 - [Calculate step size](https://github.com/seonghapark/cuav/wiki/Making-Rail#calculate-step-size)
 
@@ -14,7 +14,7 @@
 |--------|--------|
 Stepper Motor | Nema 17(Torque: 1.68Nm)
 Driver | TB6600
-Raspberry Pi B2 | Raspbian Buster
+Raspberry Pi B2 | Raspbian Jessie
 Rail Length | 120 cm
 Language | python 2.7
 
@@ -51,7 +51,7 @@ Subdivision | 1/1, 1/2, 1/4, 1/8, 1/16, 1/32
 | Type | Info |
 |--------|--------|
 Model | Raspberry Pi 2 Model B
-OS | Raspbian Buster
+OS | Raspbian Jessie
 CPU | 900MHz quad-core ARM Cortex-A7 CPU
 RAM | 1GB
 Recommended Voltage | 3.3V
@@ -59,9 +59,9 @@ Recommended Current | 2A
 
 <br/>
 
-## Install Raspbian Buster in Raspbian Pi 3
+## Install Raspbian Jessie in Raspbian Pi 3
 
-1. [Download](https://www.raspberrypi.org/downloads/raspbian/) img file (Raspbian Buster with desktop and recommended software)
+1. [Download](https://www.raspberrypi.org/downloads/raspbian/) img file (Raspbian Jessie with desktop and recommended software)
 2. Using [balenaEtcher](https://www.balena.io/etcher/), load img file to SD card
 3. Set environment
 
