@@ -7,10 +7,14 @@
 
 <br><br>
 
+## Things that you will prepare
+
+## Connect UgCS and DJI Phantom 2
 1. Create a hotsopt on the Android device
 2. Connect laptop to the created hotspot. Wait until laptop gets IP address assigned.
 3. Start **UgCS for DJI** on the Android device. Start **UgCS** desktop on the laptop.<br>
-If the connection is **_not set automatically_** then do following:<br>
+   ![KakaoTalk_20191011_141844125_01](https://user-images.githubusercontent.com/38516906/66677747-57fc7f80-ec38-11e9-8dff-d4017e9df156.jpg)
+   <br>If the connection is **_not set automatically_** then do following:<br>
    * On Windows run terminal (cmd) and ping tablet's IP address to check connection.<br>
      (On macOS: Application > Utilites > Terminal.app)<br>
      To get IP address open Settings in **UgCS for DJI**.<br>
