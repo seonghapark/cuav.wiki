@@ -4,6 +4,7 @@
 - [Install Raspbian Jessie in Raspbian Pi 3](https://github.com/seonghapark/cuav/wiki/Making-Rail#install-raspbian-Jessie-in-raspbian-pi-3)
 - [How to connect Stepper motor, Driver, and Raspberry Pi](https://github.com/seonghapark/cuav/wiki/Making-Rail#how-to-connect-stepper-motor-driver-and-raspberry-pi)
 - [Calculate step size](https://github.com/seonghapark/cuav/wiki/Making-Rail#calculate-step-size)
+- [Making Rail](https://github.com/seonghapark/cuav/wiki/Making-Rail#making-rail)
 
 <br/>
 
@@ -133,7 +134,7 @@ Raspberry Pi will burn if voltage is 12V, So use a different power than the moto
 
 - Steps per inch = 200 X 4 X 5.18 / 5 = **828.8**
 
-</br>
+<br/>
 
 ## Making Rail
 
