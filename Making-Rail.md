@@ -132,3 +132,18 @@ Raspberry Pi will burn if voltage is 12V, So use a different power than the moto
 | Lead Screw | · Lead = 5|
 
 - Steps per inch = 200 X 4 X 5.18 / 5 = **828.8**
+
+</br>
+
+## Making Rail
+
+### Make BK and profile connector
+
+- Use 3D printer to print connector
+<img src="https://i.ibb.co/phnVMQV/2.png" width="70%">
+
+- Connect connector and profile
+<img src="https://i.ibb.co/1zQ7GNt/1.png" width="70%">
+
+- Result
+<img src="https://i.ibb.co/L8F3Wpg/3.png" width="70%">
