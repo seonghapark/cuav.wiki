@@ -9,6 +9,8 @@
 
 ## Things that you will prepare
 
+## Setting Drone 
+
 ## Connect UgCS and DJI Phantom 2
 1. Create a hotsopt on the Android device
 2. Connect laptop to the created hotspot. Wait until laptop gets IP address assigned.
