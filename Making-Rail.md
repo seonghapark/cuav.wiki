@@ -117,7 +117,7 @@ Raspberry Pi will burn if voltage is 12V, So use a different power than the moto
 
 | Type | Value |
 |------|-------|
-| Stepper Motor | · deg/step = 1.8º <br/> · steps/rev = 360/1.8 = 200 |
+| Stepper Motor | · deg/step = 1.8º <br/> · steps/rev = 360/1.8 = 200 (resolution) |
 | Micro Stepping | · pulse/step = 4 <br/> · pulse/rev = 800 |
 | Rotary Table | · gear reduction = 1:5.18 <br/> · deg/rev = 360/5.18=69.49807 |
 
