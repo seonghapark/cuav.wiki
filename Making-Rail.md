@@ -132,7 +132,7 @@ Raspberry Pi will burn if voltage is 12V, So use a different power than the moto
 | Gear Reduction | · Multiplier = 5.18 |
 | Lead Screw | · Lead = 5|
 
-- Steps per inch = 200 X 4 X 5.18 / 5 = **828.8**
+- Steps per inch = 200 X 4 X 5.18 * 5 = **20720**
 
 <br/>
 
