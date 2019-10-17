@@ -26,7 +26,7 @@ Language | python 2.7
 | Type | Info |
 |--------|--------|
 Model | 17HS4401G-PG518(Nema17)
-Ratio | 1:5.18
+Ratio | 11:57
 Recommended Voltage | 12-24V
 Rated current | 1.6A
 Step Angle(W/O Gearbox) | 1.8°
@@ -119,20 +119,20 @@ Raspberry Pi will burn if voltage is 12V, So use a different power than the moto
 |------|-------|
 | Stepper Motor | · deg/step = 1.8º <br/> · steps/rev = 360/1.8 = 200 (resolution) |
 | Micro Stepping | · pulse/step = 4 <br/> · pulse/rev = 800 |
-| Rotary Table | · gear reduction = 1:5.18 <br/> · deg/rev = 360/5.18=69.49807 |
+| Rotary Table | · gear reduction = 11:57 <br/> · deg/rev = 360/(57/11)=69.4737 |
 
-- Steps per deg = 200 X 4 / 69.49807 = **11.51111**
-- 1 cycle = 200 X 4 X 518 = **4144**
+- Steps per deg = 200 X 4 / 69.4737 = **11.515152**
+- 1 cycle = 200 X 4 X (57 / 11) = **4,145.45454545**
 
 ### Linear
 | Type | Value |
 |------|-------|
 | Stepper Motor | · deg/step = 1.8º <br/> · steps/rev = 360/1.8 = 200 |
 | Micro Stepping | · pulse/step = 4 <br/> · pulse/rev = 800 |
-| Gear Reduction | · Multiplier = 5.18 |
-| Lead Screw | · Lead = 5|
+| Gear Reduction | · Multiplier = 57 / 11 |
+| Lead Screw | · Lead = 5 |
 
-- Steps per inch = 200 X 4 X 5.18 * 5 = **20720**
+- Steps per inch = 200 X 4 X (57 / 11) * 5 = **20,727.272727**
 
 <br/>
 
