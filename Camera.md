@@ -17,6 +17,8 @@ The repository requires the following environment:
 Installing all requirements would take a long time, so we used the image created by a different author. You can download Raspbian Stretch + ROS + Opencv installed image in [Medium Post](https://medium.com/@rosbots/ready-to-use-image-raspbian-stretch-ros-opencv-324d6f8dcd96) and more details configuring the image can be found in this [github repo](https://github.com/ROSbots/rosbots_setup_tools).
 
 
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/CVgjhIS"><a href="//imgur.com/a/CVgjhIS"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+
 ### How to train custom object
 
 
