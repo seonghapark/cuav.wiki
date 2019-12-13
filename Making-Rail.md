@@ -129,22 +129,41 @@ Arduino will burn if voltage is 24V, So use a different power than the motor dri
 
 First, you have to print these three connector for combine all the component
 
-* **connector for motor, BK12 and profile**
-* **connector for opposite side of the motor(BF12) and profile**
-* **connector for bearing, ball screw, and profile**
+* `connector for motor, BK12 and profile`
+* `connector for opposite side of the motor(BF12) and profile`
+* `connector for bearing, ball screw, and profile`
 
 This is how these connector looks like.
 
-* connector for motor, BK12 and profile
+* `connector for motor, BK12 and profile`
 <img src="https://i.ibb.co/kKsd4Xb/BK12.png" width="40%">
 
-* connector for opposite side of the motor(BF12) and profile
+* `connector for opposite side of the motor(BF12) and profile`
 <img src="https://i.ibb.co/VpkS4fT/BF12.png" width="40%">
 
-* connector for bearing, ball screw, and profile
+* `connector for bearing, ball screw, and profile`
 <img src="https://i.ibb.co/7Xr3bjs/connector.png" width="40%">
 
 
-This is process that connect connector and profile.
+This is explanation that how to connect connector and profile.
 
 <img src="https://i.ibb.co/1zQ7GNt/1.png" width="70%">
+
+
+### Make rader flate using 3D printer
+
+
+### How to assemble the rail
+
+1. Connect `connector for motor, BK12 and profile` to profile and fasten to the profile with screws
+2. Connect motor and BK12 to `connector for motor, BK12 and profile`
+3. Connect coupler to the stepper motor
+4. Connect ball nut to ball screw
+5. Connect `connector for bearing, ball screw, and profile` to ball nut using screws
+6. Connect `connector for bearing, ball screw, and profile` and four bearings using screws
+7. Make four bearings goes to profile home well, and connect end of the ball screw to the coupler of the motor side
+8. Connect `connector for opposite side of the motor(BF12) and profile` to profile and connect BF12 to connector and other side of the ball screw
+
+If you connect these connector to profile, it looks like this.
+
+<img src="https://i.ibb.co/25t8pVg/final.png" width="90%">
