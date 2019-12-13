@@ -1,23 +1,22 @@
 # Wiki for Making Rail
 ## Contents
 - [Hardware Information](https://github.com/seonghapark/cuav/wiki/Making-Rail#hardware-information)
-- [Install Raspbian Jessie in Raspbian Pi 3](https://github.com/seonghapark/cuav/wiki/Making-Rail#install-raspbian-Jessie-in-raspbian-pi-3)
 - [How to connect Stepper motor, Driver, and Raspberry Pi](https://github.com/seonghapark/cuav/wiki/Making-Rail#how-to-connect-stepper-motor-driver-and-raspberry-pi)
 - [Calculate step size](https://github.com/seonghapark/cuav/wiki/Making-Rail#calculate-step-size)
 - [Making Rail](https://github.com/seonghapark/cuav/wiki/Making-Rail#making-rail)
 
 <br/>
 
-
+***
 ## Hardware Information
 
 | Type | Version |
 |--------|--------|
 Stepper Motor | Nema 17(Torque: 1.68Nm)
 Driver | TB6600
-Raspberry Pi B2 | Raspbian Jessie
+Arduino | Arduino Uno
 Rail Length | 120 cm
-Language | python 2.7
+
 
 ### Stepper Motor
 
@@ -46,29 +45,11 @@ Output current | 0.5A-4.0A
 Subdivision | 1/1, 1/2, 1/4, 1/8, 1/16, 1/32
 
 
-### Raspberry pi
-<img src="https://media.digikey.com/Photos/Raspberry%20Pi/RASPBERRY-PI-2-MODEL-B.JPG" width="30%">
-
-| Type | Info |
-|--------|--------|
-Model | Raspberry Pi 2 Model B
-OS | Raspbian Jessie
-CPU | 900MHz quad-core ARM Cortex-A7 CPU
-RAM | 1GB
-Recommended Voltage | 3.3V
-Recommended Current | 2A
-
 <br/>
 
-## Install Raspbian Jessie in Raspbian Pi 3
+***
 
-1. [Download](https://www.raspberrypi.org/downloads/raspbian/) img file (Raspbian Jessie with desktop and recommended software)
-2. Using [balenaEtcher](https://www.balena.io/etcher/), load img file to SD card
-3. Set environment
-
-<br/>
-
-## How to connect Stepper motor, Driver, and Raspberry Pi
+## How to connect Stepper motor, Driver, and Arduino
 
 ### Connect Motor and Motor Driver
 
@@ -84,7 +65,7 @@ Green | `A-`
 Black | `A+`
 
 
-### Connect Motor Driver and Raspberry Pi
+### Connect Motor Driver and Arduino
 
 <img src="https://i.ibb.co/jVKzVMQ/Kakao-Talk-20190920-131017998.jpg" width="30%">
 
@@ -96,9 +77,9 @@ In my case, I use external power. So I connect (+) to `VCC`, and (-) to `GND`. I
 Step Angle = Motor Step Angle / Micro Step
 
 
-### Connect adaptor to Raspberry Pi
+### Connect adaptor to Arduino
 
-Raspberry Pi will burn if voltage is 12V, So use a different power than the motor driver. In my case, I use adapter for Raspberry Pi.(exclusive)
+Arduino will burn if voltage is 24V, So use a different power than the motor driver. In my case, I use adapter(5V) for Arduino.(exclusive)
 
 - `PLS+` = `CLK+`
 - `PLS-` = `CLK-`
@@ -107,9 +88,13 @@ Raspberry Pi will burn if voltage is 12V, So use a different power than the moto
 - `ENA+` = `EN+`
 - `ENA-` = `EN-`
 
-<img src="https://i.ibb.co/y4LbFmf/img.png" width="100%">
+<img src="https://i.ibb.co/BzL5NC2/wiring2.png" width="50%">
 
 <br/>
+<br/>
+
+
+***
 
 ## Calculate step size
 
@@ -136,15 +121,30 @@ Raspberry Pi will burn if voltage is 12V, So use a different power than the moto
 
 <br/>
 
+***
+
 ## Making Rail
 
-### Make BK and profile connector
+### Make connector using 3D printer
 
-- Use 3D printer to print connector
-<img src="https://i.ibb.co/phnVMQV/2.png" width="70%">
+First, you have to print these three connector for combine all the component
 
-- Connect connector and profile
+* **connector for motor, BK12 and profile**
+* **connector for opposite side of the motor(BF12) and profile**
+* **connector for bearing, ball screw, and profile**
+
+This is how these connector looks like.
+
+* connector for motor, BK12 and profile
+<img src="https://i.ibb.co/kKsd4Xb/BK12.png" width="40%">
+
+* connector for opposite side of the motor(BF12) and profile
+<img src="https://i.ibb.co/VpkS4fT/BF12.png" width="40%">
+
+* connector for bearing, ball screw, and profile
+<img src="https://i.ibb.co/7Xr3bjs/connector.png" width="40%">
+
+
+This is process that connect connector and profile.
+
 <img src="https://i.ibb.co/1zQ7GNt/1.png" width="70%">
-
-- Result
-<img src="https://i.ibb.co/L8F3Wpg/3.png" width="70%">
