@@ -1,4 +1,3 @@
-# All about Camera 
 ## Contents
 - [Environment setting to use a camera in raspberry pi](#Environment-setting-to-use-a-camera-in-raspberry-pi)
 <br/>
