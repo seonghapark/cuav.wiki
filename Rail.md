@@ -1,9 +1,11 @@
 # Wiki for Making Rail
 ## Contents
-* [Hardware Information](https://github.com/seonghapark/cuav/wiki/Making-Rail#hardware-information)
-* [How to connect Stepper motor, Driver, and Raspberry Pi](https://github.com/seonghapark/cuav/wiki/Making-Rail#how-to-connect-stepper-motor-driver-and-raspberry-pi)
-* [Calculate step size](https://github.com/seonghapark/cuav/wiki/Making-Rail#calculate-step-size)
-* [Making Rail](https://github.com/seonghapark/cuav/wiki/Making-Rail#making-rail)
+* [Hardware Information](https://github.com/seonghapark/cuav/wiki/rail#hardware-information)
+* [How to connect Stepper motor, Driver, and Raspberry Pi](https://github.com/seonghapark/cuav/wiki/rail#how-to-connect-stepper-motor-driver-and-raspberry-pi)
+* [Calculate step size](https://github.com/seonghapark/cuav/wiki/rail#calculate-step-size)
+* [Making Rail](https://github.com/seonghapark/cuav/wiki/rail#making-rail)
+* [How to control stepper motor](https://github.com/seonghapark/cuav/wiki/rail#how-to-control-stepper-motor)
+* [What we did and what to do](https://github.com/seonghapark/cuav/wiki/rail#what-we-did-and-what-to-do)
 
 <br/>
 
@@ -172,3 +174,31 @@ Final result is like this.
 If you connect these connector to profile, it looks like this.
 
 <img src="https://i.ibb.co/25t8pVg/final.png" width="90%">
+
+
+<br/>
+<br/>
+<br/>
+
+
+## How to control stepper motor
+
+Using this [code](https://github.com/seonghapark/cuav/blob/fall2019/GUAVA/catkin_ws/src/rail/temp_rail/rail_with_arduino.ino) and Arduino IDE, you can control stepper motor.
+
+(It need to be editted this code to import with ROS)
+
+
+
+<br/>
+<br/>
+
+
+## What we did and what to do
+
+### We already did
+* Making rail
+* Control with arduino(moves 40 inches in 70 seconds)
+
+### Future work
+* Control stepper motor faster
+* Connect with ROS using Raspberry pi(Raspberry Pi + Arduino)
