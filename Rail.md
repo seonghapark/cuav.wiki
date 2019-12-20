@@ -1,13 +1,13 @@
 # Wiki for Making Rail
 ## Contents
-- [Hardware Information](https://github.com/seonghapark/cuav/wiki/Making-Rail#hardware-information)
-- [How to connect Stepper motor, Driver, and Raspberry Pi](https://github.com/seonghapark/cuav/wiki/Making-Rail#how-to-connect-stepper-motor-driver-and-raspberry-pi)
-- [Calculate step size](https://github.com/seonghapark/cuav/wiki/Making-Rail#calculate-step-size)
-- [Making Rail](https://github.com/seonghapark/cuav/wiki/Making-Rail#making-rail)
+* [Hardware Information](https://github.com/seonghapark/cuav/wiki/Making-Rail#hardware-information)
+* [How to connect Stepper motor, Driver, and Raspberry Pi](https://github.com/seonghapark/cuav/wiki/Making-Rail#how-to-connect-stepper-motor-driver-and-raspberry-pi)
+* [Calculate step size](https://github.com/seonghapark/cuav/wiki/Making-Rail#calculate-step-size)
+* [Making Rail](https://github.com/seonghapark/cuav/wiki/Making-Rail#making-rail)
 
 <br/>
 
-***
+
 ## Hardware Information
 
 | Type | Version |
@@ -46,8 +46,8 @@ Subdivision | 1/1, 1/2, 1/4, 1/8, 1/16, 1/32
 
 
 <br/>
-
-***
+<br/>
+<br/>
 
 ## How to connect Stepper motor, Driver, and Arduino
 
@@ -92,9 +92,8 @@ Arduino will burn if voltage is 24V, So use a different power than the motor dri
 
 <br/>
 <br/>
+<br/>
 
-
-***
 
 ## Calculate step size
 
@@ -120,8 +119,8 @@ Arduino will burn if voltage is 24V, So use a different power than the motor dri
 - Steps per inch = 200 X 4 X (57 / 11) * 5 = **20,727.272727**
 
 <br/>
-
-***
+<br/>
+<br/>
 
 ## Making Rail
 
@@ -151,6 +150,12 @@ This is explanation that how to connect connector and profile.
 
 
 ### Make rader flate using 3D printer
+Print `radar_antenna_half1.stl`, `radar_antenna_half2.stl`, `radar_board_half1.stl`, `radar_board_half2.stl` in [here](https://github.com/seonghapark/cuav/tree/fall2019/Documents/Rail) using 3D printer, connect `radar_antenna_half1`+`radar_antenna_half2`, and `radar_board_half1`+`radar_board_half2` using soldering iron.
+
+Final result is like this.
+
+<img src="https://i.ibb.co/mG4BL13/3.png" width="80%">
+
 
 
 ### How to assemble the rail
