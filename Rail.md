@@ -81,12 +81,12 @@ Step Angle = Motor Step Angle / Micro Step
 
 Arduino will burn if voltage is 24V, So use a different power than the motor driver. In my case, I use adapter(5V) for Arduino.(exclusive)
 
-- `PLS+` = `CLK+`
-- `PLS-` = `CLK-`
-- `DIR+` = `CW+`
-- `DIR-` = `CW-`
-- `ENA+` = `EN+`
-- `ENA-` = `EN-`
+* `PLS+` = `CLK+`
+* `PLS-` = `CLK-`
+* `DIR+` = `CW+`
+* `DIR-` = `CW-`
+* `ENA+` = `EN+`
+* `ENA-` = `EN-`
 
 <img src="https://i.ibb.co/BzL5NC2/wiring2.png" width="50%">
 
@@ -105,8 +105,8 @@ Arduino will burn if voltage is 24V, So use a different power than the motor dri
 | Micro Stepping | · pulse/step = 4 <br/> · pulse/rev = 800 |
 | Rotary Table | · gear reduction = 11:57 <br/> · deg/rev = 360/(57/11)=69.4737 |
 
-- Steps per deg = 200 X 4 / 69.4737 = **11.515152**
-- 1 cycle = 200 X 4 X (57 / 11) = **4,145.45454545**
+* Steps per deg = 200 X 4 / 69.4737 = **11.515152**
+* 1 cycle = 200 X 4 X (57 / 11) = **4,145.45454545**
 
 ### Linear
 | Type | Value |
@@ -116,7 +116,7 @@ Arduino will burn if voltage is 24V, So use a different power than the motor dri
 | Gear Reduction | · Multiplier = 57 / 11 |
 | Lead Screw | · Lead = 5 |
 
-- Steps per inch = 200 X 4 X (57 / 11) * 5 = **20,727.272727**
+* Steps per inch = 200 X 4 X (57 / 11) * 5 = **20,727.272727**
 
 <br/>
 <br/>
