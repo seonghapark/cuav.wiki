@@ -154,7 +154,7 @@ Print `radar_antenna_half1.stl`, `radar_antenna_half2.stl`, `radar_board_half1.s
 
 Final result is like this.
 
-<img src="https://i.ibb.co/mG4BL13/3.png" width="80%">
+<img src="https://i.ibb.co/mG4BL13/3.png" width="90%">
 
 
 
